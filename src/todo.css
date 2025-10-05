@@ -1,0 +1,75 @@
+.to-do-list {
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+button {
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+.add-button {
+  background-color: green;
+}
+.add-button:hover {
+  background-color: lightgreen;
+}
+.delete-btn {
+  background-color: rgb(128, 28, 0);
+}
+.delete-btn:hover {
+  background-color: rgb(238, 156, 144);
+}
+.moveUp-btn {
+  background-color: rgb(26, 0, 128);
+}
+.moveUp-btn:hover {
+  background-color: rgba(17, 0, 128, 0.699);
+}
+.moveDown-btn {
+  background-color: rgb(113, 0, 128);
+}
+.moveDown-btn:hover {
+  background-color: rgb(199, 61, 217);
+}
+
+input[type="text"] {
+  font-size: 1 rem;
+  padding: 10px;
+  border: 2px solid;
+  border-radius: 5px;
+}
+ol {
+  padding: 0;
+}
+li {
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: rgb(70, 70, 5);
+  margin-bottom: 10px;
+  border: 3px solid rgb(45, 128, 0);
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+.text {
+  flex: 1;
+  /* grow, shrink, basis -- to take as much space for flex */
+}
+
+.delete-btn,
+.moveDown-btn,
+.moveUp-btn {
+  padding: 8px 12px;
+}
